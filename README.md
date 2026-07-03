@@ -1,2 +1,21 @@
-# Project-Name-Titanic-Survival-Prediction
-Build a machine learning model that predicts whether a passenger survived the Titanic disaster based on features such as passenger class, gender, age, fare, number of siblings/spouses, number of parents/children, and embarkation port. 
+# Titanic Survival Prediction
+
+## Objective
+Predict whether a passenger survived using a Decision Tree Classifier.
+
+## Dataset
+Download **train.csv** from Kaggle Titanic competition and place it in this folder.
+
+## Features
+Pclass, Sex, Age, SibSp, Parch, Fare, Embarked
+
+## Output
+1 = Survived
+0 = Did Not Survive
+
+## Run
+pip install -r requirements.txt
+python titanic_prediction.py
+
+Then:
+python predict.py
